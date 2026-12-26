@@ -1,0 +1,11 @@
+# Core (required to run tests, ingest, and retrieval — no API key needed)
+numpy>=1.26
+
+# LLM generation + agent (needed only for `ask`/agent, uses an API key)
+anthropic>=0.40.0
+
+# MCP client — lets the agent call tools from an MCP server
+mcp>=1.2.0
+
+# Config
+python-dotenv>=1.0.1

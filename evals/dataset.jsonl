@@ -1,0 +1,8 @@
+{"question": "Which Dart operator returns a default value when the left-hand side is null?", "expected_sources": ["dart_null_safety.md"], "expected_keywords": ["??", "if-null"]}
+{"question": "What pattern does the flutter_bloc package implement?", "expected_sources": ["flutter_state_management.md"], "expected_keywords": ["BLoC", "business logic"]}
+{"question": "In Clean Architecture, in which direction do source-code dependencies point?", "expected_sources": ["clean_architecture.md"], "expected_keywords": ["inward"]}
+{"question": "What transport does MCP most commonly use?", "expected_sources": ["mcp_overview.md"], "expected_keywords": ["stdio"]}
+{"question": "What does the late keyword do in Dart?", "expected_sources": ["dart_null_safety.md"], "expected_keywords": ["initialized", "non-nullable"]}
+{"question": "Which layer in Clean Architecture holds entities and use-cases?", "expected_sources": ["clean_architecture.md"], "expected_keywords": ["domain"]}
+{"question": "What are the three core primitives exposed by an MCP server?", "expected_sources": ["mcp_overview.md"], "expected_keywords": ["tools", "resources", "prompts"]}
+{"question": "What is recommended for ephemeral widget state in Flutter?", "expected_sources": ["flutter_state_management.md"], "expected_keywords": ["setState"]}
